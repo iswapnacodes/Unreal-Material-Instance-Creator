@@ -1,6 +1,6 @@
-# Unreal Material Instance Creator — Stage 1
+# Unreal Material Instance Creator
 
-A Python-based automation tool developed in Unreal Engine 5.5 to simplify material instance creation and automatic naming through a custom Content Browser right-click menu.
+A Python-based automation tool developed in Unreal Engine 5.5 to simplify material instance creation and maintain consistent naming conventions through a custom right-click menu.
 
 ## Features
 
@@ -8,54 +8,39 @@ A Python-based automation tool developed in Unreal Engine 5.5 to simplify materi
 - Automatically adds the MI_ naming prefix.
 - Automatically assigns the parent material.
 - Creates and saves the instance in the same folder.
-- Prevents duplicate asset creation.
-- Displays success, warning and failure popups.
+- Prevents accidental asset overwriting.
+- Displays popup notifications.
 - Supports automatic menu registration on editor startup.
 
 ## Screenshots
 
 ### Custom Right-Click Menu
 
-Custom menu option to create a material instance with automatic naming.
+Creates a material instance directly from the Content Browser using a custom menu option.
 
 ![Context Menu](ContextMenu.png)
 
-### Success Popup
+### Successful Material Instance Creation
 
 Displays a confirmation message with the parent material and generated instance name.
 
 ![Success](Success.png)
 
-### Created Material Instance
+### Automatically Named Material Instance
 
-Automatically creates MI_Wood_Walnut1 from M_Wood_Walnut1.
+Creates a material instance with the MI_ naming convention.
 
 ![Created Instance](CreatedInstance.png)
-
-### Duplicate Protection
-
-Displays a warning when the material instance already exists.
-
-![Duplicate Warning](DuplicateWarning.png)
 
 ## Development Roadmap
 
 ### Stage 1 — Completed
 
-- Automated material instance creation and naming.
-- Parent material assignment.
-- Custom right-click menu integration.
-- Duplicate protection.
-- Automatic asset saving.
-- Popup notifications.
+Automated material instance creation with consistent naming, parent assignment, custom right-click menu integration and automatic asset saving.
 
 ### Stage 2 — Planned
 
-- Option to create additional material instances from the same parent material.
-- Confirmation popup when a material instance already exists.
-- User-defined material instance names.
-- Automatic MI_ prefix for custom names.
-- Custom name validation and duplicate protection.
+Support for creating multiple material instances from the same parent material with user-defined names and automatic MI_ prefix assignment.
 
 ## Tools Used
 
@@ -67,4 +52,4 @@ Displays a warning when the material instance already exists.
 
 ## Objective
 
-To automate repetitive material creation tasks, maintain consistent asset naming conventions and improve artist workflows through Unreal Engine Python automation.
+To reduce repetitive manual tasks, maintain consistent asset naming conventions and improve artist workflows through Unreal Engine Python automation.
